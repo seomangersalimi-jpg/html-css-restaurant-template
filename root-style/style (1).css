@@ -1,0 +1,39 @@
+/*! CSS Starter | v1.0.0 */
+/* فقط متغیرها؛ بدون تغییر پیش‌فرض‌های صفحه. */
+:root {
+  /* رنگ‌ها بر اساس کاربرد */
+  --color-page: #f8fafc;
+  --color-surface: #ffffff;
+  --color-text: #0f172a;
+  --color-text-muted: #475569;
+  --color-primary: #1d4ed8;
+  --color-primary-hover: #1e40af;
+  --color-on-primary: #ffffff;
+  --color-border: #cbd5e1;
+
+  /* تایپوگرافی */
+  --font-body: Tahoma, system-ui, sans-serif;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.25rem;
+  --line-height-body: 1.7;
+  --font-weight-normal: 400;
+  --font-weight-bold: 700;
+
+  /* فاصله‌های مشترک برای padding، margin و gap */
+  --space-xs: 0.25rem;
+  --space-sm: 0.5rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2rem;
+
+  /* چیدمان واکنش‌گرا */
+  --container-max: 72rem;
+  --page-gutter: var(--space-md);
+
+  /* حاشیه، گوشه‌ها و سایه */
+  --border-default: 1px solid var(--color-border);
+  --radius-sm: 0.375rem;
+  --radius-md: 0.75rem;
+  --shadow-card: 0 2px 8px rgb(15 23 42 / 10%);
+}
